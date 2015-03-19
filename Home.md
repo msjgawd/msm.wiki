@@ -1,1 +1,3 @@
 A wiki for MSM...
+
+Ideas page: [here](https://github.com/msjgawd/msm/wiki/Ideas)
